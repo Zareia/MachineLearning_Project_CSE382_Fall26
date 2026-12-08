@@ -7,6 +7,12 @@ An end-to-end machine learning system on the **City Hotel (H2)** booking dataset
 - **Task C – Clustering:** unsupervised booking/customer segments
 - PCA / LDA experiments, hyperparameter tuning, saved inference artifacts, and a CLI/GUI application
 
+## Phase 2 guide and report
+
+- [Task responsibilities and deadlines](PHASE_2_README.md)
+- [Editable report and direct PDF export](reports/phase2/README.md)
+
+
 ## Dataset
 
 `data/raw/H2.csv`: 79,330 bookings × 31 variables, arrivals between 2015-07-01 and 2017-08-31.

@@ -25,3 +25,6 @@ data/processed/*
 
 # Byte-identical copy of the committed xgb_classification_splits.csv (same split policy and seed)
 outputs/decision_tree_classification_splits.csv
+
+# Regenerated report PDF (editable source stays in reports/phase2/)
+output/pdf/

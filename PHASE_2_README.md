@@ -9,7 +9,7 @@ Read your task below before choosing in the WhatsApp poll. Choose up to two pref
 1. **Working code:** pushed from your own GitHub account, with your branch/PR link and the exact command to run it.
 2. **Results:** baseline versus tuned/optimized results, search settings, best parameters, relevant tables/figures, and training time.
 3. **Application handover:** input columns/types, output format, and how to load/run your component. Provide saved pipelines for selected prediction models, including fitted preprocessing and transformations.
-4. **Your report section:** explain what you did, why, results, leakage risks, and limitations. Include your reproduction command.
+4. **Your report section:** fill in your task's section in the [combined report](reports/phase2/FINAL_REPORT.md); add your name on its cover page. Explain what you did, why, results, leakage risks, and limitations. Include your reproduction command.
 5. **A short explanation:** enough for the rest of the team to understand your work for the discussion. Tell us early if you are blocked.
 
 ## Task 1: Linear Regression + K-Means
@@ -104,3 +104,21 @@ Include source, configuration, dependencies, report, results, exact run commands
 Everyone must understand the complete workflow, since discussion questions may cover any task. Grading: **40% discussion, 40% technical, 20% report**. No per-person model quota is specified.
 
 Source: [project specification](CSE382_Project_Description_Milestones.pdf). The task division and internal deadlines above are team planning choices.
+
+## Report editing and PDF export
+
+Everyone edits their own section in [FINAL_REPORT.md](reports/phase2/FINAL_REPORT.md). Add all six names on the cover page. Put pictures in `reports/phase2/assets/` and insert their Markdown image links outside code blocks so they appear in the PDF.
+
+From the repository root, install the export dependencies once:
+
+```bash
+python -m pip install -r requirements-report.txt
+```
+
+Generate or refresh the PDF after editing:
+
+```bash
+python scripts/export_phase2_report.py
+```
+
+Open `output/pdf/Phase_2_Report.pdf`. The exporter includes the college logo, cover, tables, images, and page numbers. The editable Markdown, logo, and export script belong in Git; the generated demo PDF is ignored. Supporting file links do not embed attachments into the PDF. See the [report instructions](reports/phase2/README.md) for details.
